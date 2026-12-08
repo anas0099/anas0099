@@ -32,7 +32,7 @@ Most of my work sits where three things meet: agent benchmarks, LLM-as-judge gra
 
 ### Get in touch
 
-Open to contract work on AI evaluation, agent benchmarks and AI security testing.
+Open to work on AI evaluation, agent benchmarks and AI security testing.
 
 - **Email:** [anas.1610017@gmail.com](mailto:anas.1610017@gmail.com)
 - **LinkedIn:** [linkedin.com/in/anas-ansari-7870a2158](https://www.linkedin.com/in/anas-ansari-7870a2158/)
