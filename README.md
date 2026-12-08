@@ -24,7 +24,11 @@ Most of my work sits where three things meet: agent benchmarks, LLM-as-judge gra
 
 ### Tools I use every day
 
-Python, TypeScript, Node.js, FastAPI, Docker, pytest, Jest, Git, Linux, the Claude and OpenAI APIs, Claude Code, Cursor, Codex, Copilot
+- **Languages:** Python, TypeScript, JavaScript (Node.js), Java
+- **Testing and quality:** pytest, Jest, mypy, ruff, GitHub Actions
+- **Backend and infra:** FastAPI, SQLite, PostgreSQL, Docker, Linux
+- **AI:** Claude API, OpenAI API, tool-use agents, structured outputs, LLM-as-judge
+- **Coding agents I evaluate and work with:** Claude Code, Cursor, Codex, Copilot
 
 ### Get in touch
 
