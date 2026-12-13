@@ -90,61 +90,51 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 ### Team Lead (Pod Lead) and Technical Super Reviewer · [Mercor](https://mercor.com)
 <sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
 
-AI training and evaluation for frontier coding agents.
+🏆 **Elite: Top 1% of Software Engineering experts and Top 1% in India** (2026)
 
-🏆 **Rated Elite: Top 1% of Software Engineering experts and Top 1% of experts in India** (2026), and recognised as a Human Data Veteran.
+- **Team lead:** run a pod of task writers and reviewers, mentor new contributors, give final technical sign-off.
+- **Task building:** long-horizon agentic tasks for frontier coding agents, with hidden tests and tamper-resistant graders.
+- **Calibration and review:** tune difficulty against frontier models, audit tasks for correctness and cheat-resistance.
+- **Verifier hardening:** 27/27 attacks blocked, 18/18 broken solutions caught.
 
-- **Team lead** for a pod of task writers and reviewers: assign work, set the quality bar and hit delivery deadlines.
-- **Mentor and onboard** new contributors on task design, verifiers and difficulty calibration.
-- **Final technical reviewer** for the team before submission.
-- **Turn new guidance into team process:** playbooks, checklists and templates.
-- **Build long-horizon agentic tasks** that frontier coding agents work on for hours.
-- **Ship complete task packages:** environment, instructions, reference solution, hidden tests and an automated scorer.
-- **Calibrate difficulty** so top agents stay below the target while a perfect score stays reachable.
-- **Harden verifiers** with attack and mutation probes: 27/27 attacks blocked, 18/18 broken solutions caught.
-
-**Selected work**
-
-- **Regex engine performance task:** a 16-hour agentic benchmark with an exact grader. Found 3 real bugs before release.
-- **LLM post-training tasks:** GPU fine-tuning benchmarks. Raised the reference score from 0.02 to 0.86.
-- **Replica read router:** a distributed-systems task that passed 34/34 automated quality checks.
+**Selected work:** 16-hour regex performance benchmark · LLM post-training tasks (reference 0.02 → 0.86) · distributed-systems read router (34/34 quality checks)
 
 <details>
 <summary><b>📂 All projects I worked on (click to expand)</b></summary>
 
 <br/>
 
-| When | Project | Role | Summary |
-| --- | --- | --- | --- |
-| Mar – Apr 2026 | SWE agent trajectories | Author · reviewer | Verified patches on real open-source issues |
-| Mar – Jun 2026 | Code reasoning QA | Author · reviewer | Rubric-graded code questions |
-| Mar – Jun 2026 | Coding-assistant baselines | Solver | Head-to-head assistant comparisons |
-| Mar – Jul 2026 | Skill uplift tasks | Author | Tasks that measure skill-document uplift |
-| Mar 2026 | Terminal agent task | Author | A terminal-bench style task |
-| Apr – May 2026 | Document-generation trajectories | Author | Fixed document-generation trajectories |
-| May 2026 | Tool-use reasoning annotation | Annotator | Reasoning rewrites for tool-use agents |
-| May – Jun 2026 | Technical QA benchmark | Author · reviewer | QA authoring and 100+ PR reviews |
-| May – Sep 2026 | Preference ranking | Annotator · auditor | Pairwise and pointwise judging |
-| Jun – Aug 2026 | Patch verification | Reviewer · super reviewer | 100+ AI patches checked with unit tests |
-| Jul – Aug 2026 | RL environments | Reviewer | Browser app-building environments |
-| Jul – Oct 2026 | Codebase comprehension QA | Author → super reviewer | 200+ tasks written or reviewed |
-| Aug 2026 | GPU kernels | Author | Reference CUDA kernels |
-| Aug – Oct 2026 | Agentic coding tasks | Reviewer · super reviewer | ~100 issue-derived tasks |
-| Aug – Oct 2026 | Full-stack app benchmark | Author · super reviewer | 60+ tasks, 70+ PRs |
-| Sep – Nov 2026 | Long-running SWE tasks | Auditor | Leakage and reward-hack audits |
-| Sep – Oct 2026 | SWE task QC | Reviewer | Paired QC with agreement scoring |
-| Sep, Nov 2026 | Context compaction | Author · reviewer | Golden summaries and rubrics |
-| Oct 2026 | Trajectory side-by-side | Reviewer | Blinded agent-run ratings |
-| Oct 2026 | Systems benchmarks | Author | Distributed systems and post-training tasks |
-| Oct – Dec 2026 | Expert engineering documents | Author | ~20 engineering analysis tasks |
-| Oct – Nov 2026 | Vision grounding | Author · reviewer | Object-counting tasks |
-| Nov 2026 | Long-horizon engineering | Team lead · author | Multi-hour engineering tasks |
-| Nov 2026 | Long-horizon task review | Reviewer · auditor | Peer and super review |
-| Nov 2026 | Multi-turn iOS agents | Author | SwiftUI agent evals |
-| Nov 2026 | Subagent delegation | Author | Multi-agent delegation rubrics |
-| Nov – Dec 2026 | Application security | Pod lead · author | 7 planted-vulnerability tasks |
-| Dec 2026 | Memory-safety challenges | Author | 3 C exploitation challenges |
-| Dec 2026 | Task integrity audits | Auditor | ~170 integrity audits |
+| When | Project | Role |
+| --- | --- | --- |
+| Mar – Apr 2026 | SWE agent trajectories | Author · reviewer |
+| Mar – Jun 2026 | Code reasoning QA | Author · reviewer |
+| Mar – Jun 2026 | Coding-assistant baselines | Solver |
+| Mar – Jul 2026 | Skill uplift tasks | Author |
+| Mar 2026 | Terminal agent task | Author |
+| Apr – May 2026 | Document-generation trajectories | Author |
+| May 2026 | Tool-use reasoning annotation | Annotator |
+| May – Jun 2026 | Technical QA benchmark | Author · reviewer |
+| May – Sep 2026 | Preference ranking | Annotator · auditor |
+| Jun – Aug 2026 | Patch verification | Reviewer · super reviewer |
+| Jul – Aug 2026 | RL environments | Reviewer |
+| Jul – Oct 2026 | Codebase comprehension QA | Author → super reviewer |
+| Aug 2026 | GPU kernels | Author |
+| Aug – Oct 2026 | Agentic coding tasks | Reviewer · super reviewer |
+| Aug – Oct 2026 | Full-stack app benchmark | Author · super reviewer |
+| Sep – Nov 2026 | Long-running SWE tasks | Auditor |
+| Sep – Oct 2026 | SWE task QC | Reviewer |
+| Sep, Nov 2026 | Context compaction | Author · reviewer |
+| Oct 2026 | Trajectory side-by-side | Reviewer |
+| Oct 2026 | Systems benchmarks | Author |
+| Oct – Dec 2026 | Expert engineering documents | Author |
+| Oct – Nov 2026 | Vision grounding | Author · reviewer |
+| Nov 2026 | Long-horizon engineering | Team lead · author |
+| Nov 2026 | Long-horizon task review | Reviewer · auditor |
+| Nov 2026 | Multi-turn iOS agents | Author |
+| Nov 2026 | Subagent delegation | Author |
+| Nov – Dec 2026 | Application security | Pod lead · author |
+| Dec 2026 | Memory-safety challenges | Author |
+| Dec 2026 | Task integrity audits | Auditor |
 
 </details>
 
@@ -170,40 +160,40 @@ Review and build training and benchmark data that teaches frontier LLMs to solve
 
 ## 🧪 Evaluation work
 
-Since 2025 I've worked on evaluation for frontier models and coding agents, on **100+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
+Since 2025: **100+ projects** as author, reviewer, super reviewer, auditor and team lead. I build tasks strong models can't fake, then attack my own grader until wrong answers can't pass.
 
-| Area | Role | What I built or checked |
+| Area | Role | Focus |
 | --- | --- | --- |
-| **Long-horizon engineering** | Author · reviewer · auditor | Multi-hour agent tasks: speeding up real C libraries under exact-output checks, porting legacy engineering programs from a manual and archived runs, recovering hidden state from noisy sensor data, chip-design, CAD/CAM and data-engineering problems. Sandboxed, no-network graders. |
-| **Systems performance** | Author | Query execution, storage compaction, distributed coordination, crash safety, overload control and small-model post-training, each with a workload generator, an independent checker and baseline and ceiling score anchors. |
-| **Application security** | Author · pod lead | Authentication and authorization flaws planted in real open-source web backends, with look-alike safe code as decoys, graded in three stages: detect, exploit, fix. |
-| **Memory safety** | Author | C exploitation challenges (heap overflow, use-after-free, out-of-bounds index) under PIE, ASLR, NX and full RELRO. Differential verifiers: the vulnerable build must fall and the fixed build must hold. |
-| **Expert engineering documents** | Author | Mechanical, industrial and IT-governance analysis from messy PDFs, spreadsheets and Word files with planted cross-document traps. Deliverables in Excel, Word, slides, DXF and STEP/STL, graded by weighted rubrics. |
-| **Full-stack app building** | Author · super reviewer | 60+ app-generation tasks (Astro/Svelte, Rust Axum, Express, Postgres) with browser-driven rubric graders, hardened into a target difficulty band with CI kept green. |
-| **Codebase comprehension** | Author · super reviewer | Architecture, root-cause, onboarding and API questions on large open-source repos, with golden answers, positive and negative rubrics, convincing distractor answers and offline containers. |
-| **SWE agent tasks** | Author · reviewer | Agent trajectories and verified patches on real issues in Python, Go and Rust repos. Review of issue-derived tasks whose rubrics grade both the outcome and the engineering process. |
-| **MCP agentic coding** | Reviewer · author | Tasks where the model must discover and call tools through MCP servers: repo snapshot, tool layer, reference solution and verifier, reviewed end to end in Docker against a 7-point quality bar. |
-| **Mobile agents** | Author | Multi-turn SwiftUI / Swift 6 evals: starter apps, five-turn feature scripts with time-zone, migration and accessibility traps, reference builds and runs across model tiers. |
-| **GPU kernels** | Author | Reference CUDA kernels for low-precision ops (fp8, NVFP4) used in kernel-generation evals. |
-| **RL environments** | Reviewer | Browser app-building environments: ran the apps, checked oracles, rubrics and model trials. |
-| **Task integrity** | Auditor | ~170 audits for reward hacks, answer leaks, unstated rules and broken tasks, every finding tied to a file and line. Verdicts held up under independent adjudication. |
-| **Patch verification** | Reviewer | 100+ AI-generated patches checked with custom unit tests run in Docker. |
-| **Preference and trajectories** | Annotator · auditor | Pairwise and pointwise judging of coding-agent output, side-by-side trajectory review, audits of other annotators, head-to-head comparisons of coding assistants. |
-| **Context, vision and tool use** | Annotator · reviewer | Golden summaries and rubrics for long-context compaction, adversarial object counting with segmentation masks, reasoning rewrites for tool-use agents, skill-document uplift tests. |
+| **Long-horizon engineering** | Author · reviewer · auditor | Multi-hour tasks across performance, data, chip design and CAD/CAM |
+| **Systems performance** | Author | Query execution, storage, distributed coordination, post-training |
+| **Application security** | Author · pod lead | Planted auth flaws graded on detect, exploit and fix |
+| **Memory safety** | Author | C exploitation challenges with differential verifiers |
+| **Expert engineering documents** | Author | Engineering analysis with spreadsheet, report and CAD deliverables |
+| **Full-stack app building** | Author · super reviewer | 60+ app tasks with browser-driven graders |
+| **Codebase comprehension** | Author · super reviewer | Q&A on large open-source repos with rubrics |
+| **SWE agent tasks** | Author · reviewer | Verified patches and trajectories on real issues |
+| **MCP agentic coding** | Reviewer · author | Tool-use coding tasks reviewed end to end in Docker |
+| **Mobile agents** | Author | Multi-turn SwiftUI agent evals |
+| **GPU kernels** | Author | Reference CUDA kernels |
+| **RL environments** | Reviewer | Browser app-building environments |
+| **Task integrity** | Auditor | ~170 audits for reward hacks and leaks |
+| **Patch verification** | Reviewer | 100+ AI patches checked with unit tests |
+| **Preference and trajectories** | Annotator · auditor | Pairwise judging and trajectory review |
+| **Context, vision and tool use** | Annotator · reviewer | Compaction summaries, object counting, tool-use reasoning |
 
 ### ✅ What a task needs before I ship it
 
-- **Both ends measured.** The reference solution scores full marks and a do-nothing run scores zero. If the empty run scores anything, the grader is reading the wrong thing.
-- **Answers out of reach.** Hidden tests and expected outputs live in a separate verifier image with no network, copied in only after the agent stops.
-- **Fail closed.** If setup, install or parsing breaks, the score is 0. A stale or planted reward file never counts.
-- **Near-misses fail.** Plausible wrong answers and look-alike safe code are part of the test set, because that is where weak graders give away points.
-- **Every graded rule is stated.** If the grader checks a path, a key, a format or a time limit, the instructions say so, without giving away the method.
-- **Difficulty is measured, not guessed.** Repeated runs across several model families, aiming for a band where the best models still fail often enough to learn something.
-- **Clean package.** A scan for leaked names, local paths and answers, a duplicate check against earlier tasks, and a hash receipt so the reviewed files are the shipped files.
+- **Both ends measured:** the reference scores full marks, an empty run scores zero.
+- **Answers out of reach:** hidden tests live outside the agent's sandbox.
+- **Fail closed:** if anything breaks, the score is 0.
+- **Near-misses fail:** plausible wrong answers are part of the test set.
+- **Every graded rule is stated** in the instructions.
+- **Difficulty is measured** with repeated runs across model families.
+- **Clean package:** leak scan, duplicate check and hash receipt.
 
-### 🔍 What I look for when I review someone else's task
+### 🔍 What I look for when I review a task
 
-Answer leakage · instruction realism · clarity · verifier integrity · grading alignment. When an agent fails, the first question is *why*: did it reason badly, is the verifier wrong, or did the infrastructure break? Each finding comes with the file, the line and what it does to the score.
+Answer leakage · instruction realism · clarity · verifier integrity · grading alignment. Every finding comes with the file, the line and its effect on the score.
 
 ---
 
