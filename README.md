@@ -5,11 +5,11 @@
 </p>
 
 <p align="center">
-  <picture>
+  <a><picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-light.svg" />
     <img src="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-light.svg" width="554" alt="I write the tasks frontier models fail." />
-  </picture>
+  </picture></a>
 </p>
 
 <p align="center">
@@ -21,18 +21,18 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Backend_engineering-6%2B_years-24292F?style=for-the-badge" height="26" alt="6+ years backend engineering" />&nbsp;
-  <img src="https://img.shields.io/badge/Kafka_events-120M%2B%2Fday-1F6FEB?style=for-the-badge" height="26" alt="120M+ Kafka events per day" />&nbsp;
-  <img src="https://img.shields.io/badge/Ingestion-17M%2B_records%2Fday-0B6477?style=for-the-badge" height="26" alt="17M+ records per day ingestion" />&nbsp;
-  <img src="https://img.shields.io/badge/Throughput-50%C3%97_(20K%E2%86%921M%2B%2Fday)-8A3324?style=for-the-badge" height="26" alt="50x ingestion throughput, 20K to 1M+ records per day" />&nbsp;
-  <img src="https://img.shields.io/badge/API-1M%2B_req%2Fday_%C2%B7_99.99%25_uptime-2EA043?style=for-the-badge" height="26" alt="1M+ API requests per day at 99.99% uptime" />
+  <a><img src="https://img.shields.io/badge/Backend_engineering-6%2B_years-24292F?style=for-the-badge" height="26" alt="6+ years backend engineering" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Kafka_events-120M%2B%2Fday-1F6FEB?style=for-the-badge" height="26" alt="120M+ Kafka events per day" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Ingestion-17M%2B_records%2Fday-0B6477?style=for-the-badge" height="26" alt="17M+ records per day ingestion" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Throughput-50%C3%97_(20K%E2%86%921M%2B%2Fday)-8A3324?style=for-the-badge" height="26" alt="50x ingestion throughput, 20K to 1M+ records per day" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/API-1M%2B_req%2Fday_%C2%B7_99.99%25_uptime-2EA043?style=for-the-badge" height="26" alt="1M+ API requests per day at 99.99% uptime" /></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI_evaluation_projects-100%2B-6E40C9?style=for-the-badge" height="26" alt="100+ AI evaluation projects" />&nbsp;
-  <img src="https://img.shields.io/badge/Tasks_authored-10000%2B-0B6477?style=for-the-badge" height="26" alt="10000+ tasks authored" />&nbsp;
-  <img src="https://img.shields.io/badge/Reviewed_%26_audited-10000%2B-8A3324?style=for-the-badge" height="26" alt="10000+ tasks reviewed and audited" />&nbsp;
-  <img src="https://img.shields.io/badge/Model_families_evaluated-20%2B-14746F?style=for-the-badge" height="26" alt="20+ model families evaluated" />
+  <a><img src="https://img.shields.io/badge/AI_evaluation_projects-100%2B-6E40C9?style=for-the-badge" height="26" alt="100+ AI evaluation projects" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Tasks_authored-10000%2B-0B6477?style=for-the-badge" height="26" alt="10000+ tasks authored" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Reviewed_%26_audited-10000%2B-8A3324?style=for-the-badge" height="26" alt="10000+ tasks reviewed and audited" /></a>&nbsp;
+  <a><img src="https://img.shields.io/badge/Model_families_evaluated-20%2B-14746F?style=for-the-badge" height="26" alt="20+ model families evaluated" /></a>
 </p>
 
 <p align="center">
@@ -44,7 +44,7 @@
   <a href="https://www.linkedin.com/in/anas-ansari-7870a2158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:anas.1610017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email" /></a>&nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Aanas0099+is%3Apublic+-user%3Aanas0099&type=pullrequests"><img src="https://img.shields.io/badge/Open_source-PRs-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Open-source pull requests" /></a>&nbsp;
-  <img src="https://img.shields.io/badge/Open_to-Backend_%C2%B7_AI_engineering_%C2%B7_AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to backend, AI engineering and AI evaluation roles" />
+  <a><img src="https://img.shields.io/badge/Open_to-Backend_%C2%B7_AI_engineering_%C2%B7_AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to backend, AI engineering and AI evaluation roles" /></a>
 </p>
 
 > [!IMPORTANT]
