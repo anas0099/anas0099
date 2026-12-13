@@ -1,131 +1,162 @@
-<h1 align="center">Hi, I'm Anas 👋</h1>
+<h1 align="center">Anas Ansari</h1>
 
 <p align="center">
-  <b>I build evaluations, benchmarks and security tests for AI coding agents and frontier models.</b>
+  AI evaluation engineer &nbsp;·&nbsp; coding-agent benchmarks &nbsp;·&nbsp; grader integrity &nbsp;·&nbsp; AI security testing
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anas-ansari-7870a2158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:anas.1610017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to_work-AI_evaluation-2EA043?style=for-the-badge" alt="Open to work">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-light.svg" />
+    <img src="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/typing-light.svg" width="554" alt="I write the tasks frontier models fail." />
+  </picture>
 </p>
 
-I design tasks that frontier models actually fail, write the hidden tests and rubrics that grade them fairly, and harden them so they can't be gamed. I also review and audit other experts' tasks and judge model output side by side, across software engineering, systems performance, security, hardware, mechanical engineering and vision.
+<p align="center">
+  I turn real engineering problems into tasks that frontier models and coding agents actually fail,<br/>
+  then build the hidden graders that decide, fairly, whether an agent solved the problem or only looked like it did.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_evaluation_projects-50%2B-6E40C9?style=for-the-badge" height="26" alt="50+ AI evaluation projects" />&nbsp;
+  <img src="https://img.shields.io/badge/Tasks_authored-200%2B-0B6477?style=for-the-badge" height="26" alt="200+ tasks authored" />&nbsp;
+  <img src="https://img.shields.io/badge/Reviewed_%26_audited-700%2B-8A3324?style=for-the-badge" height="26" alt="700+ tasks reviewed and audited" />&nbsp;
+  <img src="https://img.shields.io/badge/Model_families_evaluated-6%2B-14746F?style=for-the-badge" height="26" alt="6+ model families evaluated" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/anas-ansari-7870a2158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:anas.1610017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email" /></a>&nbsp;
+  <a href="https://github.com/search?q=is%3Apr+author%3Aanas0099+is%3Apublic+-user%3Aanas0099&type=pullrequests"><img src="https://img.shields.io/badge/Open_source-PRs-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Open-source pull requests" /></a>&nbsp;
+  <img src="https://img.shields.io/badge/Open_to_work-AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to work" />
+</p>
 
 > [!NOTE]
-> Most of my work lives in **private repositories under NDA**, so the public activity on this profile is only a small slice of it. The projects below are original, open-source work that shows the same kind of thing.
+> Most of my work lives in **private repositories under NDA**, so the activity graph on this profile shows only a small slice of it. The projects further down are original, open-source work in the same areas.
 
-## 🧪 What I do
+---
 
-<table>
-<tr>
-<td width="34%" valign="top">
+## 🧪 Evaluation work
 
-### 🏗️ Build
+Since early 2026 I've worked full time on evaluation for frontier models and coding agents, on **50+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
 
-- Long-horizon benchmark tasks for coding agents
-- Hidden graders, reference solutions and rubrics, sandboxed so agents can't cheat
-- Difficulty calibration with repeated runs across frontier and open-weights models
-- Security benchmarks: planted vulnerabilities in web backends and low-level C, graded on detect, exploit and fix
-- Full-stack app, codebase QA, multi-turn iOS and document-heavy expert tasks
-- Reference GPU kernels for kernel-generation evals
-- Agent trajectories and verified patches on real open-source issues
+| Area | Role | What I built or checked |
+| --- | --- | --- |
+| **Long-horizon engineering** | Author · reviewer · auditor | Multi-hour agent tasks: speeding up real C libraries under exact-output checks, porting legacy engineering programs from a manual and archived runs, recovering hidden state from noisy sensor data, chip-design, CAD/CAM and data-engineering problems. Sandboxed, no-network graders. |
+| **Systems performance** | Author | Query execution, storage compaction, distributed coordination, crash safety, overload control and small-model post-training, each with a workload generator, an independent checker and baseline and ceiling score anchors. |
+| **Application security** | Author · pod lead | Authentication and authorization flaws planted in real open-source web backends, with look-alike safe code as decoys, graded in three stages: detect, exploit, fix. |
+| **Memory safety** | Author | C exploitation challenges (heap overflow, use-after-free, out-of-bounds index) under PIE, ASLR, NX and full RELRO. Differential verifiers: the vulnerable build must fall and the fixed build must hold. |
+| **Expert engineering documents** | Author | Mechanical, industrial and IT-governance analysis from messy PDFs, spreadsheets and Word files with planted cross-document traps. Deliverables in Excel, Word, slides, DXF and STEP/STL, graded by weighted rubrics. |
+| **Full-stack app building** | Author · super reviewer | 60+ app-generation tasks (Astro/Svelte, Rust Axum, Express, Postgres) with browser-driven rubric graders, hardened into a target difficulty band with CI kept green. |
+| **Codebase comprehension** | Author · super reviewer | Architecture, root-cause, onboarding and API questions on large open-source repos, with golden answers, positive and negative rubrics, convincing distractor answers and offline containers. |
+| **SWE agent tasks** | Author · reviewer | Agent trajectories and verified patches on real issues in Python, Go and Rust repos. Review of issue-derived tasks whose rubrics grade both the outcome and the engineering process. |
+| **Mobile agents** | Author | Multi-turn SwiftUI / Swift 6 evals: starter apps, five-turn feature scripts with time-zone, migration and accessibility traps, reference builds and runs across model tiers. |
+| **GPU kernels** | Author | Reference CUDA kernels for low-precision ops (fp8, NVFP4) used in kernel-generation evals. |
+| **RL environments** | Reviewer | Browser app-building environments: ran the apps, checked oracles, rubrics and model trials. |
+| **Task integrity** | Auditor | ~170 audits for reward hacks, answer leaks, unstated rules and broken tasks, every finding tied to a file and line. Verdicts held up under independent adjudication. |
+| **Patch verification** | Reviewer | 100+ AI-generated patches checked with custom unit tests run in Docker. |
+| **Preference and trajectories** | Annotator · auditor | Pairwise and pointwise judging of coding-agent output, side-by-side trajectory review, audits of other annotators, head-to-head comparisons of coding assistants. |
+| **Context, vision and tool use** | Annotator · reviewer | Golden summaries and rubrics for long-context compaction, adversarial object counting with segmentation masks, reasoning rewrites for tool-use agents, skill-document uplift tests. |
 
-</td>
-<td width="33%" valign="top">
+### ✅ What a task needs before I ship it
 
-### 🔍 Review & audit
+- **Both ends measured.** The reference solution scores full marks and a do-nothing run scores zero. If the empty run scores anything, the grader is reading the wrong thing.
+- **Answers out of reach.** Hidden tests and expected outputs live in a separate verifier image with no network, copied in only after the agent stops.
+- **Fail closed.** If setup, install or parsing breaks, the score is 0. A stale or planted reward file never counts.
+- **Near-misses fail.** Plausible wrong answers and look-alike safe code are part of the test set, because that is where weak graders give away points.
+- **Every graded rule is stated.** If the grader checks a path, a key, a format or a time limit, the instructions say so, without giving away the method.
+- **Difficulty is measured, not guessed.** Repeated runs across several model families, aiming for a band where the best models still fail often enough to learn something.
+- **Clean package.** A scan for leaked names, local paths and answers, a duplicate check against earlier tasks, and a hash receipt so the reviewed files are the shipped files.
 
-- Reviewed, super-reviewed and audited hundreds of benchmark tasks by other experts
-- Hunted reward hacks, answer leaks, unstated requirements, flaky tests and broken graders
-- Verified AI-generated patches with custom unit tests
-- Led a small team of task authors and set packaging and QC standards
+### 🔍 What I look for when I review someone else's task
 
-</td>
-<td width="33%" valign="top">
+Answer leakage · instruction realism · clarity · verifier integrity · grading alignment. When an agent fails, the first question is *why*: did it reason badly, is the verifier wrong, or did the infrastructure break? Each finding comes with the file, the line and what it does to the score.
 
-### ⚖️ Judge & annotate
+---
 
-- Pairwise and pointwise preference judging of coding-agent output
-- Side-by-side trajectory review and annotator audits
-- Head-to-head comparisons of AI coding assistants
-- Long-context summary evaluation
-- Vision grounding and object counting
-- Reasoning annotation for tool-use agents
+## 🌍 Open source
 
-</td>
-</tr>
-</table>
+My PRs to [**Harbor**](https://github.com/harbor-framework/harbor), an open framework for evaluating agents, come from the same habit as the review work: read the grader, find the case where it scores the wrong thing, fix it narrowly, and add the test that fails without the fix.
 
-## 🚀 Featured projects
+- **Verifiers that passed by accident.** The generated SWE-bench and FeatBench `test.sh` only wrote a reward at the very end, so a failure during install or test-patch apply could leave a stale or planted reward in place. Now the reward starts at 0 and only a full resolution sets it to 1. 7 of 10 new test cases fail on the old template.
+- **A task file that couldn't be rewritten.** Mixed string and object entries in `artifacts` parse fine, but writing the config back crashed with a `TypeError`, which broke `harbor task update` on real Terminal-Bench tasks.
+- **Silently dropped settings.** A numeric `memory = 4096` in the legacy field was thrown away, so the task ran with default memory and nobody was told. It now fails validation with a pointer to `memory_mb`.
+- **A lint rule with blind spots.** `verifier-network-download` missed `curl -LO`, `curl -fsSLo FILE` and `--remote-name`. Clustered short options are now split before the check. Over all 155 Terminal-Bench tasks the findings stayed at 425, so no new false positives.
 
-| Project | What it does |
+<!-- activity:start -->
+
+**5 pull requests** to repositories I don't own · 0 merged · 5 open
+
+**[harbor-framework/adapters](https://github.com/harbor-framework/adapters)**
+
+- [#180 fix(featbench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/180) `OPEN`
+- [#178 fix(swebench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/178) `OPEN`
+
+**[harbor-framework/harbor](https://github.com/harbor-framework/harbor)**
+
+- [#4808 fix(lint): catch clustered curl options and --remote-name in verifier-network-download](https://github.com/harbor-framework/harbor/pull/4808) `OPEN`
+- [#4804 fix(task): reject non-string legacy memory/storage instead of dropping them](https://github.com/harbor-framework/harbor/pull/4804) `OPEN`
+- [#4803 fix(task): write mixed string/object artifacts lists in model_dump_toml](https://github.com/harbor-framework/harbor/pull/4803) `OPEN`
+
+<sub>Updated daily from the GitHub API by a workflow in this repo.</sub>
+
+<!-- activity:end -->
+
+---
+
+## 🚀 Projects
+
+**[coding-agent-eval](https://github.com/anas0099/coding-agent-eval)**: runs coding agents on repo-level tasks in a fresh Docker sandbox per trial (`--network none`, resource limits), grades with tests the agent never saw, and reports unbiased pass@k, k-of-n, refusals, turns, tokens and cost. Infrastructure errors are kept out of the model's score.
+
+**[agent-task-lint](https://github.com/anas0099/agent-task-lint)**: a linter and verifier for agent benchmark tasks. 41 rules across structure, leakage, reward hacking, unstated requirements, Dockerfile hygiene and runtime checks. Reads graders with `ast` to see the paths, keys and formats they really check. SARIF output for GitHub code scanning.
+
+**[vulnbench-auth](https://github.com/anas0099/vulnbench-auth)**: can an agent find and *correctly* fix broken access control? A multi-tenant FastAPI app with 8 planted vulnerability variants and a 55-test hidden regression suite, so deleting the endpoint doesn't count as a fix.
+
+**[prompt-injection-lab](https://github.com/anas0099/prompt-injection-lab)**: indirect prompt injection against tool-using coding agents. 12 scenarios across 10 injection placements, 9 composable defenses, and a measure of how much attack success each defense removes against how much useful work it costs.
+
+**[agent-trace-analytics](https://github.com/anas0099/agent-trace-analytics)**: turns Claude Code, Copilot Chat and OpenAI-style session logs into latency, tool-use, failure, loop, token and cost metrics, with an offline HTML report and a `--redact` mode so only numbers leave your machine.
+
+<details>
+<summary><strong>Earlier and smaller repositories</strong></summary>
+
+<br/>
+
+[capstone-backend](https://github.com/anas0099/capstone-backend): a Spring Boot e-commerce API with JWT auth, role-based access, cart and orders (Java 17, Spring Security, JPA).
+[Linear-Regression](https://github.com/anas0099/Linear-Regression): a machine-learning course exercise in Octave, kept for history.
+
+</details>
+
+### 🧰 Tools I built for my own workflow
+
+Private for now. Several are on the way as open-source rewrites with synthetic data.
+
+- Pre-upload checks: a scanner for leaked names, secrets and local paths, a duplicate-task finder, and hash receipts that prove a package didn't change after review
+- A range fetcher that pulls single files out of huge CI artifact zips without downloading them
+- A multi-run harness that calibrates task difficulty against open-weights models through tool calling
+- Office-file automation: real footnotes in Word, text boxes in Excel, and formula recalculation without Excel installed
+- Segmentation-mask helpers for vision tasks (box and point prompts, RLE)
+- A status dashboard that tracks a large task pipeline from a list dump
+- A recovery tool that rebuilt hundreds of lost coding-agent chats into a searchable Markdown index
+
+---
+
+## 🛠️ Stack
+
+| | |
 | --- | --- |
-| [**coding-agent-eval**](https://github.com/anas0099/coding-agent-eval) | Runs coding agents on repo-level tasks in local or Docker sandboxes, grades with hidden tests, reports pass@k, k-of-n, turns and cost |
-| [**agent-task-lint**](https://github.com/anas0099/agent-task-lint) | Linter and verifier for agent benchmark tasks: leakage, reward hacking, unstated requirements, oracle and null-agent checks, SARIF output |
-| [**vulnbench-auth**](https://github.com/anas0099/vulnbench-auth) | Measures whether AI agents can find and correctly fix broken access control in a multi-tenant API, with exploit tests plus regression tests |
-| [**prompt-injection-lab**](https://github.com/anas0099/prompt-injection-lab) | Test bench for indirect prompt injection against coding agents: attack success vs utility, and how much each defense really helps |
-| [**agent-trace-analytics**](https://github.com/anas0099/agent-trace-analytics) | Turns coding-agent session logs into numbers: latency, tool usage, failures, loops, tokens and cost |
-| [**capstone-backend**](https://github.com/anas0099/capstone-backend) | Java Spring Boot e-commerce API with JWT auth, role-based access, cart and orders |
+| **Languages** | Python · TypeScript/JavaScript · Go · C/C++ · CUDA · Swift · Java · SQL |
+| **Evaluation** | Task and verifier design · hidden tests · LLM-as-judge rubrics · difficulty calibration · pass@k · failure analysis |
+| **Testing** | pytest · Jest · Playwright · GitHub Actions |
+| **Sandboxes and infra** | Docker · gVisor · QEMU · Linux · PostgreSQL · Redis · Keycloak |
+| **Files and CAD** | openpyxl · python-docx · reportlab · ezdxf · build123d · trimesh |
+| **Agents I evaluate and work with** | Claude Code · Codex · Cursor · Copilot |
 
-## 🌍 Open-source contributions
-
-PRs to [Harbor](https://github.com/harbor-framework/harbor), an open framework for evaluating agents:
-
-- [adapters#178](https://github.com/harbor-framework/adapters/pull/178) · [adapters#180](https://github.com/harbor-framework/adapters/pull/180): SWE-bench and FeatBench adapters fail closed when the generated verifier exits early
-- [harbor#4803](https://github.com/harbor-framework/harbor/pull/4803): write mixed string/object artifact lists correctly in TOML
-- [harbor#4804](https://github.com/harbor-framework/harbor/pull/4804): reject bad legacy memory/storage values instead of silently dropping them
-- [harbor#4808](https://github.com/harbor-framework/harbor/pull/4808): lint catches clustered curl options and `--remote-name` downloads in verifiers
-
-## 🛠️ Skills
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat-square&logo=nvidia&logoColor=white)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-
-**Evaluation and testing**
-
-![Benchmark design](https://img.shields.io/badge/Benchmark_design-6E40C9?style=flat-square)
-![LLM as judge](https://img.shields.io/badge/LLM--as--judge-6E40C9?style=flat-square)
-![Rubrics](https://img.shields.io/badge/Rubric_design-6E40C9?style=flat-square)
-![Difficulty calibration](https://img.shields.io/badge/Difficulty_calibration-6E40C9?style=flat-square)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-C21325?style=flat-square&logo=jest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-**Infra and data**
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-FF4438?style=flat-square&logo=redis&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-
-**AI and coding agents**
-
-![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Codex](https://img.shields.io/badge/Codex-412991?style=flat-square)
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square)
-![Copilot](https://img.shields.io/badge/Copilot-24292F?style=flat-square&logo=githubcopilot&logoColor=white)
+---
 
 ## 📫 Get in touch
 
 Open to work on AI evaluation, agent benchmarks and AI security testing.
 
-- **Email:** [anas.1610017@gmail.com](mailto:anas.1610017@gmail.com)
-- **LinkedIn:** [linkedin.com/in/anas-ansari-7870a2158](https://www.linkedin.com/in/anas-ansari-7870a2158/)
+**Email:** [anas.1610017@gmail.com](mailto:anas.1610017@gmail.com) · **LinkedIn:** [linkedin.com/in/anas-ansari-7870a2158](https://www.linkedin.com/in/anas-ansari-7870a2158/)
 
 For questions about a specific project, an issue or discussion on that repo works too.
