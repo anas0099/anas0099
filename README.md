@@ -38,8 +38,7 @@
 <p align="center">
   <img src="https://img.shields.io/badge/%F0%9F%8F%85_Mercor-Elite-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite" />&nbsp;
   <img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25-Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts" />&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Top_1%25-experts_in_the_world-D4A72C?style=for-the-badge" height="26" alt="Top 1% of experts in the world" />&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3_Top_1%25-experts_in_India-D4A72C?style=for-the-badge" height="26" alt="Top 1% of experts in India" />
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Top_1%25-experts_in_the_world-D4A72C?style=for-the-badge" height="26" alt="Top 1% of experts in the world" />
 </p>
 
 <p align="center">
