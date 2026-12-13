@@ -1,7 +1,7 @@
 <h1 align="center">Anas Ansari</h1>
 
 <p align="center">
-  AI evaluation engineer &nbsp;·&nbsp; coding-agent benchmarks &nbsp;·&nbsp; grader integrity &nbsp;·&nbsp; AI security testing
+  Senior Software Engineer &nbsp;·&nbsp; backend and distributed systems &nbsp;·&nbsp; AI evaluation &nbsp;·&nbsp; coding-agent benchmarks
 </p>
 
 <p align="center">
@@ -13,8 +13,15 @@
 </p>
 
 <p align="center">
-  I turn real engineering problems into tasks that frontier models and coding agents actually fail,<br/>
+  6+ years building production backend systems: event-driven pipelines, Kafka, microservices and cloud-native services at scale.<br/>
+  Alongside that, I turn real engineering problems into tasks that frontier models and coding agents actually fail,<br/>
   then build the hidden graders that decide, fairly, whether an agent solved the problem or only looked like it did.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Backend_engineering-6%2B_years-24292F?style=for-the-badge" height="26" alt="6+ years backend engineering" />&nbsp;
+  <img src="https://img.shields.io/badge/Kafka_events-120M%2B%2Fday-1F6FEB?style=for-the-badge" height="26" alt="120M+ Kafka events per day" />&nbsp;
+  <img src="https://img.shields.io/badge/Uptime-99.99%25-2EA043?style=for-the-badge" height="26" alt="99.99% uptime" />
 </p>
 
 <p align="center">
@@ -28,7 +35,7 @@
   <a href="https://www.linkedin.com/in/anas-ansari-7870a2158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:anas.1610017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email" /></a>&nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Aanas0099+is%3Apublic+-user%3Aanas0099&type=pullrequests"><img src="https://img.shields.io/badge/Open_source-PRs-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Open-source pull requests" /></a>&nbsp;
-  <img src="https://img.shields.io/badge/Open_to_work-AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to work" />
+  <img src="https://img.shields.io/badge/Open_to-Backend_%C2%B7_AI_engineering_%C2%B7_AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to backend, AI engineering and AI evaluation roles" />
 </p>
 
 > [!NOTE]
@@ -36,9 +43,44 @@
 
 ---
 
+## 💼 Experience
+
+### Senior Software Engineer II · [Cyware Labs](https://cyware.com)
+<sub>September 2020 – Present · Software Engineer → Software Engineer II → Senior Software Engineer → Senior Software Engineer II</sub>
+
+Backend and distributed systems for an enterprise cybersecurity platform.
+
+- **Led the company's largest enterprise migration** end to end, from architecture through production rollout.
+- **Architected high-throughput ingestion** with Python, AWS Lambda, S3, Kafka and PostgreSQL, scaling to **17M+ records/day**. Redesigned the processing flow and removed redundant PostgreSQL writes, lifting throughput from **20K to 1M+ records/day**.
+- **Built a Kafka messaging architecture** handling **120M+ events/day**, cutting system failure rates by 30%.
+- **Split a monolith into microservices**, improving scalability by 40% and response time by 25%. Services on AWS Lambda, Docker and Kubernetes serve **1M+ API requests/day at 99.99% uptime**.
+- **Performance and reliability:** PostgreSQL query latency down 50% through indexing and schema work, storage down 40% with Redis caching, incident resolution time down 35% with Sentry, Prometheus and Grafana.
+- **Event-driven, RAG-ready data pipelines** for contextual retrieval and AI analytics.
+- **Mentored engineers** on backend architecture, cloud-native development, CI/CD and code quality.
+
+### Pod Lead and Technical Super Reviewer · AI training and evaluation
+<sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Pod Lead</sub>
+
+- **Lead a pod of task writers and reviewers:** assign work, set the quality bar, mentor new contributors, and act as the final technical reviewer before submission.
+- **Build long-horizon agentic tasks** where frontier coding agents work on their own for 4–16 hours and 500K+ tokens: performance engineering on real C codebases, data reconstruction from noisy records, and LLM post-training on a GPU budget.
+- **Ship complete packages:** Docker environment, instructions, reference solution, public dev set, hidden test set and an automated scorer with sandbox lockdown and strict compute and time budgets.
+
+### AI Training Reviewer · Agentic coding and MCP
+<sub>June 2026 – Present · Contract · Remote</sub>
+
+- **Review and build MCP-based agentic coding tasks**, where the model must discover and call tools to solve real engineering problems, against a 7-point quality bar.
+- **Run every task end to end in Docker:** the reference scores full marks, empty solutions score zero, and the verifier can't be gamed from inside the sandbox.
+
+### 🎓 Education
+
+- **M.S. in Computer Science**, Wolf University, Europe · 2025 · GPA 10/10
+- **B.Tech in Computer Science and Engineering**, KIET Group of Institutions, Ghaziabad · 2020 · CGPA 9.05/10
+
+---
+
 ## 🧪 Evaluation work
 
-Since early 2026 I've worked full time on evaluation for frontier models and coding agents, on **100+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
+Since 2025 I've worked on evaluation for frontier models and coding agents, on **100+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
 
 | Area | Role | What I built or checked |
 | --- | --- | --- |
@@ -50,6 +92,7 @@ Since early 2026 I've worked full time on evaluation for frontier models and cod
 | **Full-stack app building** | Author · super reviewer | 60+ app-generation tasks (Astro/Svelte, Rust Axum, Express, Postgres) with browser-driven rubric graders, hardened into a target difficulty band with CI kept green. |
 | **Codebase comprehension** | Author · super reviewer | Architecture, root-cause, onboarding and API questions on large open-source repos, with golden answers, positive and negative rubrics, convincing distractor answers and offline containers. |
 | **SWE agent tasks** | Author · reviewer | Agent trajectories and verified patches on real issues in Python, Go and Rust repos. Review of issue-derived tasks whose rubrics grade both the outcome and the engineering process. |
+| **MCP agentic coding** | Reviewer · author | Tasks where the model must discover and call tools through MCP servers: repo snapshot, tool layer, reference solution and verifier, reviewed end to end in Docker against a 7-point quality bar. |
 | **Mobile agents** | Author | Multi-turn SwiftUI / Swift 6 evals: starter apps, five-turn feature scripts with time-zone, migration and accessibility traps, reference builds and runs across model tiers. |
 | **GPU kernels** | Author | Reference CUDA kernels for low-precision ops (fp8, NVFP4) used in kernel-generation evals. |
 | **RL environments** | Reviewer | Browser app-building environments: ran the apps, checked oracles, rubrics and model trials. |
@@ -144,10 +187,13 @@ Private for now. Several are on the way as open-source rewrites with synthetic d
 
 | | |
 | --- | --- |
-| **Languages** | Python · TypeScript/JavaScript · Go · C/C++ · CUDA · Swift · Java · SQL |
+| **Languages** | Python · Go · Java · TypeScript/JavaScript · C/C++ · CUDA · Swift · SQL · Bash |
+| **Backend and data** | FastAPI · microservices · event-driven architecture · Kafka · PostgreSQL · Redis · Elasticsearch · REST APIs · data pipelines · system design |
+| **Cloud and DevOps** | AWS Lambda · Amazon S3 · Docker · Kubernetes · CI/CD · Prometheus · Grafana · Sentry |
+| **AI and LLM** | Agentic benchmarks · MCP · verifier and reward design · LoRA fine-tuning · RAG · model evaluation and rubrics |
 | **Evaluation** | Task and verifier design · hidden tests · LLM-as-judge rubrics · difficulty calibration · pass@k · failure analysis |
 | **Testing** | pytest · Jest · Playwright · GitHub Actions |
-| **Sandboxes and infra** | Docker · gVisor · QEMU · Linux · PostgreSQL · Redis · Keycloak |
+| **Sandboxes** | Docker · gVisor · QEMU · Linux · Keycloak |
 | **Files and CAD** | openpyxl · python-docx · reportlab · ezdxf · build123d · trimesh |
 | **Agents I evaluate and work with** | Claude Code · Codex · Cursor · Copilot |
 
@@ -155,7 +201,7 @@ Private for now. Several are on the way as open-source rewrites with synthetic d
 
 ## 📫 Get in touch
 
-Open to work on AI evaluation, agent benchmarks and AI security testing.
+Open to Backend, AI Engineering, LLM Infrastructure, Applied AI and AI Evaluation roles, and open to relocation.
 
 **Email:** [anas.1610017@gmail.com](mailto:anas.1610017@gmail.com) · **LinkedIn:** [linkedin.com/in/anas-ansari-7870a2158](https://www.linkedin.com/in/anas-ansari-7870a2158/)
 
