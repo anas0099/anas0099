@@ -152,7 +152,7 @@ Review and build training and benchmark data that teaches frontier LLMs to solve
 - **Check model rollouts** against the difficulty target (only 1–2 of 6 frontier-model runs pass) and confirm failures come from real reasoning gaps, not broken tasks.
 - **Author MCP coding tasks** where the model must discover and call tools to solve real engineering problems, each with a repo snapshot, an MCP tool layer, a reference solution and an automated verifier.
 - **Engineer tamper-resistant graders:** differential test grids judged outside the sandbox, mutation testing that proves wrong solutions fail, and generated hidden answers the model can't read or forge.
-- **Ran a build-and-review pipeline across 10 MCP tasks**, fixing recurring blockers: verifiers never run end to end, answers reachable from the agent's process, and test data that never exercised a rule (paging, ordering, exact boundaries).
+- **Ran a build-and-review pipeline across 100 MCP tasks**, fixing recurring blockers: verifiers never run end to end, answers reachable from the agent's process, and test data that never exercised a rule (paging, ordering, exact boundaries).
 
 ### 🎓 Education
 
