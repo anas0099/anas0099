@@ -106,35 +106,35 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 
 | When | Project | Role |
 | --- | --- | --- |
-| Mar – Apr 2026 | SWE agent trajectories | Author · reviewer |
-| Mar – Jun 2026 | Code reasoning QA | Author · reviewer |
-| Mar – Jun 2026 | Coding-assistant baselines | Solver |
-| Mar – Jul 2026 | Skill uplift tasks | Author |
-| Mar 2026 | Terminal agent task | Author |
-| Apr – May 2026 | Document-generation trajectories | Author |
-| May 2026 | Tool-use reasoning annotation | Annotator |
-| May – Jun 2026 | Technical QA benchmark | Author · reviewer |
-| May – Sep 2026 | Preference ranking | Annotator · auditor |
-| Jun – Aug 2026 | Patch verification | Reviewer · super reviewer |
-| Jul – Aug 2026 | RL environments | Reviewer |
-| Jul – Oct 2026 | Codebase comprehension QA | Author → super reviewer |
-| Aug 2026 | GPU kernels | Author |
-| Aug – Oct 2026 | Agentic coding tasks | Reviewer · super reviewer |
+| Mar – Apr 2026 | SWE agent trajectories | Author · super reviewer |
+| Mar – Jun 2026 | Code reasoning QA | Author · super reviewer |
+| Mar – Jun 2026 | Coding-assistant baselines | Author · super reviewer |
+| Mar – Jul 2026 | Skill uplift tasks | Author · super reviewer |
+| Mar 2026 | Terminal agent task | Author · super reviewer |
+| Apr – May 2026 | Document-generation trajectories | Author · super reviewer |
+| May 2026 | Tool-use reasoning annotation | Author · super reviewer |
+| May – Jun 2026 | Technical QA benchmark | Author · super reviewer |
+| May – Sep 2026 | Preference ranking | Author · super reviewer · auditor |
+| Jun – Aug 2026 | Patch verification | Author · super reviewer |
+| Jul – Aug 2026 | RL environments | Author · super reviewer |
+| Jul – Oct 2026 | Codebase comprehension QA | Author · super reviewer |
+| Aug 2026 | GPU kernels | Author · super reviewer |
+| Aug – Oct 2026 | Agentic coding tasks | Author · super reviewer |
 | Aug – Oct 2026 | Full-stack app benchmark | Author · super reviewer |
-| Sep – Nov 2026 | Long-running SWE tasks | Auditor |
-| Sep – Oct 2026 | SWE task QC | Reviewer |
-| Sep, Nov 2026 | Context compaction | Author · reviewer |
-| Oct 2026 | Trajectory side-by-side | Reviewer |
-| Oct 2026 | Systems benchmarks | Author |
-| Oct – Dec 2026 | Expert engineering documents | Author |
-| Oct – Nov 2026 | Vision grounding | Author · reviewer |
-| Nov 2026 | Long-horizon engineering | Team lead · author |
-| Nov 2026 | Long-horizon task review | Reviewer · auditor |
-| Nov 2026 | Multi-turn iOS agents | Author |
-| Nov 2026 | Subagent delegation | Author |
-| Nov – Dec 2026 | Application security | Pod lead · author |
-| Dec 2026 | Memory-safety challenges | Author |
-| Dec 2026 | Task integrity audits | Auditor |
+| Sep – Nov 2026 | Long-running SWE tasks | Author · super reviewer · auditor |
+| Sep – Oct 2026 | SWE task QC | Author · super reviewer |
+| Sep, Nov 2026 | Context compaction | Author · super reviewer |
+| Oct 2026 | Trajectory side-by-side | Author · super reviewer |
+| Oct 2026 | Systems benchmarks | Author · super reviewer |
+| Oct – Dec 2026 | Expert engineering documents | Author · super reviewer |
+| Oct – Nov 2026 | Vision grounding | Author · super reviewer |
+| Nov 2026 | Long-horizon engineering | Team lead · author · super reviewer |
+| Nov 2026 | Long-horizon task review | Author · super reviewer · auditor |
+| Nov 2026 | Multi-turn iOS agents | Author · super reviewer |
+| Nov 2026 | Subagent delegation | Author · super reviewer |
+| Nov – Dec 2026 | Application security | Pod lead · author · super reviewer |
+| Dec 2026 | Memory-safety challenges | Author · super reviewer |
+| Dec 2026 | Task integrity audits | Author · super reviewer · auditor |
 
 </details>
 
@@ -164,22 +164,22 @@ Since 2025: **100+ projects** as author, reviewer, super reviewer, auditor and t
 
 | Area | Role | Focus |
 | --- | --- | --- |
-| **Long-horizon engineering** | Author · reviewer · auditor | Multi-hour tasks across performance, data, chip design and CAD/CAM |
-| **Systems performance** | Author | Query execution, storage, distributed coordination, post-training |
-| **Application security** | Author · pod lead | Planted auth flaws graded on detect, exploit and fix |
-| **Memory safety** | Author | C exploitation challenges with differential verifiers |
-| **Expert engineering documents** | Author | Engineering analysis with spreadsheet, report and CAD deliverables |
+| **Long-horizon engineering** | Author · super reviewer · auditor | Multi-hour tasks across performance, data, chip design and CAD/CAM |
+| **Systems performance** | Author · super reviewer | Query execution, storage, distributed coordination, post-training |
+| **Application security** | Pod lead · author · super reviewer | Planted auth flaws graded on detect, exploit and fix |
+| **Memory safety** | Author · super reviewer | C exploitation challenges with differential verifiers |
+| **Expert engineering documents** | Author · super reviewer | Engineering analysis with spreadsheet, report and CAD deliverables |
 | **Full-stack app building** | Author · super reviewer | 60+ app tasks with browser-driven graders |
 | **Codebase comprehension** | Author · super reviewer | Q&A on large open-source repos with rubrics |
-| **SWE agent tasks** | Author · reviewer | Verified patches and trajectories on real issues |
-| **MCP agentic coding** | Reviewer · author | Tool-use coding tasks reviewed end to end in Docker |
-| **Mobile agents** | Author | Multi-turn SwiftUI agent evals |
-| **GPU kernels** | Author | Reference CUDA kernels |
-| **RL environments** | Reviewer | Browser app-building environments |
-| **Task integrity** | Auditor | ~170 audits for reward hacks and leaks |
-| **Patch verification** | Reviewer | 100+ AI patches checked with unit tests |
-| **Preference and trajectories** | Annotator · auditor | Pairwise judging and trajectory review |
-| **Context, vision and tool use** | Annotator · reviewer | Compaction summaries, object counting, tool-use reasoning |
+| **SWE agent tasks** | Author · super reviewer | Verified patches and trajectories on real issues |
+| **MCP agentic coding** | Author · super reviewer | Tool-use coding tasks reviewed end to end in Docker |
+| **Mobile agents** | Author · super reviewer | Multi-turn SwiftUI agent evals |
+| **GPU kernels** | Author · super reviewer | Reference CUDA kernels |
+| **RL environments** | Author · super reviewer | Browser app-building environments |
+| **Task integrity** | Author · super reviewer · auditor | ~170 audits for reward hacks and leaks |
+| **Patch verification** | Author · super reviewer | 100+ AI patches checked with unit tests |
+| **Preference and trajectories** | Author · super reviewer · auditor | Pairwise judging and trajectory review |
+| **Context, vision and tool use** | Author · super reviewer | Compaction summaries, object counting, tool-use reasoning |
 
 ### ✅ What a task needs before I ship it
 
