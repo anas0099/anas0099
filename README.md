@@ -36,6 +36,11 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Mercor_Elite-Top_1%25_Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite: Top 1% of Software Engineering experts" />&nbsp;
+  <img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3_Top_1%25-experts_in_India-D4A72C?style=for-the-badge" height="26" alt="Top 1% of experts in India" />
+</p>
+
+<p align="center">
   <a href="https://www.linkedin.com/in/anas-ansari-7870a2158/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="26" alt="LinkedIn" /></a>&nbsp;
   <a href="mailto:anas.1610017@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" height="26" alt="Email" /></a>&nbsp;
   <a href="https://github.com/search?q=is%3Apr+author%3Aanas0099+is%3Apublic+-user%3Aanas0099&type=pullrequests"><img src="https://img.shields.io/badge/Open_source-PRs-24292F?style=for-the-badge&logo=git&logoColor=white" height="26" alt="Open-source pull requests" /></a>&nbsp;
@@ -86,6 +91,8 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 <sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
 
 AI training and evaluation for frontier coding agents.
+
+🏆 **Rated Elite: Top 1% of Software Engineering experts and Top 1% of experts in India** (2026), and recognised as a Human Data Veteran.
 
 - **Team lead** for a pod of task writers and reviewers: assign work, set the quality bar and hit delivery deadlines.
 - **Mentor and onboard** new contributors on task design, verifiers and difficulty calibration.
