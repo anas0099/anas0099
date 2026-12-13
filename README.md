@@ -42,8 +42,9 @@
   <img src="https://img.shields.io/badge/Open_to-Backend_%C2%B7_AI_engineering_%C2%B7_AI_evaluation-2EA043?style=for-the-badge" height="26" alt="Open to backend, AI engineering and AI evaluation roles" />
 </p>
 
-> [!NOTE]
-> Most of my work lives in **private repositories under NDA**, so the activity graph on this profile shows only a small slice of it. The projects further down are original, open-source work in the same areas.
+> [!IMPORTANT]
+> ### 🔒 Most of my work is private
+> **6+ years of production backend code, 10K+ pull requests and 100+ AI evaluation projects** live in private company and client repositories under NDA, so the activity graph on this profile shows only a small slice of what I ship. The projects further down are original, open-source work in the same areas.
 
 ---
 
