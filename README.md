@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8F%85_Mercor-Elite-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite" />&nbsp;
-  <img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25_worldwide-Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts worldwide" />
+  <a href="assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8F%85_Mercor-Elite-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite" /></a>&nbsp;
+  <a href="assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25_worldwide-Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts worldwide" /></a>
 </p>
 
 <p align="center">
@@ -89,6 +89,8 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 
 ### Team Lead (Pod Lead) and Technical Super Reviewer · [Mercor](https://mercor.com)
 <sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
+
+<a href="assets/mercor-2026-year-in-review.png"><img src="assets/mercor-2026-year-in-review.png" align="right" width="210" alt="My Year at Mercor 2026: Elite, Top 1% of Software Engineering experts, Top 1% of experts in India" /></a>
 
 🏆 **Elite: Top 1% of Software Engineering experts worldwide and Top 1% in India** (2026)
 
