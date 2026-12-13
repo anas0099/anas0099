@@ -36,8 +36,8 @@
 </p>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8F%85_Mercor-Elite-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite" /></a>&nbsp;
-  <a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25_worldwide-Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts worldwide" /></a>
+  <a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8F%85_Mercor-Elite_%F0%9F%94%97-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite (click to open the card)" title="Click to open the full card" /></a>&nbsp;
+  <a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25_worldwide-Software_Engineering_experts_%F0%9F%94%97-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts worldwide (click to open the card)" title="Click to open the full card" /></a>
 </p>
 
 <p align="center">
@@ -90,7 +90,7 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 ### Team Lead (Pod Lead) and Technical Super Reviewer · [Mercor](https://mercor.com)
 <sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
 
-<a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png" align="right" width="210" alt="My Year at Mercor 2026: Elite, Top 1% of Software Engineering experts, Top 1% of experts in India" /></a>
+<a href="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png"><img src="https://raw.githubusercontent.com/anas0099/anas0099/main/assets/mercor-2026-year-in-review.png" align="right" width="210" alt="My Year at Mercor 2026: Elite, Top 1% of Software Engineering experts, Top 1% of experts in India" title="Click to open the full card" /></a>
 
 🏆 **Elite: Top 1% of Software Engineering experts worldwide and Top 1% in India** (2026)
 
