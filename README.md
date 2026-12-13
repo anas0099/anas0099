@@ -92,6 +92,53 @@ AI training and evaluation for frontier coding agents.
 - **Turn new guidance into team process:** scoring rules, token minimums and difficulty gates become playbooks, checklists and templates the whole pod follows.
 - **Build long-horizon agentic tasks** where frontier coding agents work on their own for 4–16 hours and 500K+ tokens: performance engineering on real C codebases, data reconstruction from noisy records, and LLM post-training on a GPU budget.
 - **Ship complete packages:** Docker environment, instructions, reference solution, public dev set, hidden test set and an automated scorer with sandbox lockdown and strict compute and time budgets.
+- **Calibrate difficulty against frontier agents:** record do-nothing, "obvious approach" and reference scores, run frontier models, and tune until top agents stay below the target while a perfect score stays provably reachable.
+- **Harden verifiers** with attack and mutation probes: **27/27 attacks blocked, 18/18 broken solutions caught**, plus native differential testing that found real bugs before release.
+
+**Selected work**
+
+- **Regex engine performance task (16-hour agentic benchmark):** agents speed up a real open-source regex library on an emulated embedded target, with a frozen exact grader and hidden held-out workloads on a log-scale score. Reference 0.17 vs 0.06 for the obvious approach. Differential testing and mutation probes found **3 real bugs** in the reference fast path before release.
+- **LLM post-training tasks (GPU fine-tuning):** agents fine-tune Qwen2.5-0.5B in 4 hours on an H100 to learn long multiplication and program execution, graded on accuracy with a strict limit on drift from the base model. I built the reference with LoRA (rank 64) and KL replay, traced the failures to the recipe rather than the task, and lifted the reference score from **0.02 to 0.86**.
+- **Replica read router (distributed systems):** agents write a read router for a replicated database simulator, scored on routing quality behind hard safety gates. Reference 0.27 vs baseline 0, one plainly named test per instruction rule, **34/34 automated quality checks passed**.
+
+<details>
+<summary><b>📂 All projects I worked on (click to expand)</b></summary>
+
+<br/>
+
+| When | Project | Role | What I did |
+| --- | --- | --- | --- |
+| Mar – Apr 2026 | SWE agent trajectories | Author · reviewer | Solved 25+ real issues in Python, Go and Rust open-source repos with verified patches and step-by-step agent trajectories |
+| Mar – Jun 2026 | Code reasoning QA | Author · reviewer | Rubric-graded questions on root cause, architecture, PR triage and debugging, calibrated with LLM grading |
+| Mar – Jun 2026 | Coding-assistant baselines | Solver | Head-to-head runs of AI coding assistants on broken-system debugging tasks, with trajectories and latency data |
+| Mar – Jul 2026 | Skill uplift tasks | Author | Expert skill documents with paired tasks that measure whether agents improve with the skill |
+| Mar 2026 | Terminal agent task | Author | A terminal-bench style task with environment, tests and reference solution |
+| Apr – May 2026 | Document-generation trajectories | Author | Fixed document-generation scripts inside model trajectories for professional writing tasks |
+| May 2026 | Tool-use reasoning annotation | Annotator | Rewrote agent reasoning in customer-service tool-use trajectories across retail, tech support and telecom |
+| May – Jun 2026 | Technical QA benchmark | Author · reviewer | A hard system-design QA task, then review of 100+ benchmark PRs against a 40-point QC rubric |
+| May – Sep 2026 | Preference ranking | Annotator · auditor | Pairwise and pointwise judging of coding-agent trajectories, with audits of other annotators |
+| Jun – Aug 2026 | Patch verification | Reviewer · super reviewer | 100+ AI-generated patches checked against the prompt with custom unit tests run in Docker |
+| Jul – Aug 2026 | RL environments for app building | Reviewer | ~60 browser app-building environments: ran the apps, checked oracles, rubrics and model trials |
+| Jul – Oct 2026 | Codebase comprehension QA | Author → super reviewer | Architecture, root-cause, onboarding and API questions on large open-source repos, 200+ tasks written or reviewed |
+| Aug 2026 | GPU kernels | Author | Reference CUDA kernels for low-precision ops (fp8, NVFP4) used in kernel-generation evals |
+| Aug – Oct 2026 | Agentic coding tasks from real issues | Reviewer · super reviewer | ~100 issue-derived tasks with rubrics that grade both outcome and engineering process |
+| Aug – Oct 2026 | Full-stack app-building benchmark | Author · super reviewer | 60+ app tasks with browser-driven rubric graders, 70+ PRs, hardened into a target difficulty band |
+| Sep – Nov 2026 | Long-running SWE tasks | Auditor | Build-from-spec tasks audited for leakage, reward hacking and flaky tests across multi-run results |
+| Sep – Oct 2026 | SWE task QC | Reviewer | Paired QC annotation with inter-annotator agreement on SWE tasks and model rollouts |
+| Sep, Nov 2026 | Context compaction | Author · reviewer | Golden summaries of long agent sessions and the rubrics that grade them |
+| Oct 2026 | Trajectory side-by-side | Reviewer | Rated blinded coding-agent runs per task with written critiques |
+| Oct 2026 | Long-horizon systems benchmarks | Author | Query joins, storage compaction, lock manager, crash-safe key-value store, replica read router, LLM post-training, with CI frontier-agent trials |
+| Oct – Dec 2026 | Expert engineering documents | Author | ~20 mechanical, industrial and IT-governance tasks with Excel, Word, slide, DXF and STEP/STL deliverables |
+| Oct – Nov 2026 | Vision grounding | Author · reviewer | Adversarial object-counting tasks with segmentation masks |
+| Nov 2026 | Long-horizon engineering tasks | Team lead · author | 4–16 hour tasks: C performance, data reconstruction, legacy program ports, chip design, CAD/CAM |
+| Nov 2026 | Long-horizon task review | Reviewer · super reviewer · auditor | Peer review, super review and audit of other authors' long-horizon packages |
+| Nov 2026 | Multi-turn iOS agents | Author | SwiftUI / Swift 6 starter apps with five-turn feature scripts and reference builds |
+| Nov 2026 | Subagent delegation | Author | Delegation plans and rubrics for multi-agent coding runs |
+| Nov – Dec 2026 | Application security benchmark | Pod lead · author | 7 tasks with auth flaws planted in real web backends, graded on detect, exploit and fix |
+| Dec 2026 | Memory-safety challenges | Author | 3 C exploitation challenges with fail-closed differential verifiers |
+| Dec 2026 | Task integrity audits | Auditor | ~170 audits for reward hacks, answer leaks, unstated rules and broken tasks |
+
+</details>
 
 ### AI Training Reviewer, Agentic Coding and MCP · [micro1](https://micro1.ai)
 <sub>June 2026 – Present · Contract · Remote · MCP agentic coding project</sub>
