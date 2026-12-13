@@ -93,11 +93,18 @@ AI training and evaluation for frontier coding agents.
 - **Build long-horizon agentic tasks** where frontier coding agents work on their own for 4–16 hours and 500K+ tokens: performance engineering on real C codebases, data reconstruction from noisy records, and LLM post-training on a GPU budget.
 - **Ship complete packages:** Docker environment, instructions, reference solution, public dev set, hidden test set and an automated scorer with sandbox lockdown and strict compute and time budgets.
 
-### AI Training Reviewer · Agentic coding and MCP
-<sub>June 2026 – Present · Contract · Remote</sub>
+### AI Training Reviewer, Agentic Coding and MCP · [micro1](https://micro1.ai)
+<sub>June 2026 – Present · Contract · Remote · MCP agentic coding project</sub>
 
-- **Review and build MCP-based agentic coding tasks**, where the model must discover and call tools to solve real engineering problems, against a 7-point quality bar.
-- **Run every task end to end in Docker:** the reference scores full marks, empty solutions score zero, and the verifier can't be gamed from inside the sandbox.
+Review and build training and benchmark data that teaches frontier LLMs to solve real software problems with tools through MCP (Model Context Protocol).
+
+- **Review MCP agentic coding tasks** against a 7-point quality bar: provenance, MCP necessity, instruction alignment, verifier integrity, environment, calibration and code quality.
+- **Run every task end to end in Docker:** the reference scores full marks, empty solutions score zero, and the verifier can't be gamed from inside the agent's sandbox.
+- **Write evidence-backed verdicts** that point to exact files and failing cases, and guide authors through fixes for leaked answers, untested rules, ambiguous instructions and weak test data.
+- **Check model rollouts** against the difficulty target (only 1–2 of 6 frontier-model runs pass) and confirm failures come from real reasoning gaps, not broken tasks.
+- **Author MCP coding tasks** where the model must discover and call tools to solve real engineering problems, each with a repo snapshot, an MCP tool layer, a reference solution and an automated verifier.
+- **Engineer tamper-resistant graders:** differential test grids judged outside the sandbox, mutation testing that proves wrong solutions fail, and generated hidden answers the model can't read or forge.
+- **Ran a build-and-review pipeline across 10 MCP tasks**, fixing recurring blockers: verifiers never run end to end, answers reachable from the agent's process, and test data that never exercised a rule (paging, ordering, exact boundaries).
 
 ### 🎓 Education
 
