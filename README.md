@@ -18,10 +18,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/AI_evaluation_projects-50%2B-6E40C9?style=for-the-badge" height="26" alt="50+ AI evaluation projects" />&nbsp;
-  <img src="https://img.shields.io/badge/Tasks_authored-200%2B-0B6477?style=for-the-badge" height="26" alt="200+ tasks authored" />&nbsp;
-  <img src="https://img.shields.io/badge/Reviewed_%26_audited-700%2B-8A3324?style=for-the-badge" height="26" alt="700+ tasks reviewed and audited" />&nbsp;
-  <img src="https://img.shields.io/badge/Model_families_evaluated-6%2B-14746F?style=for-the-badge" height="26" alt="6+ model families evaluated" />
+  <img src="https://img.shields.io/badge/AI_evaluation_projects-100%2B-6E40C9?style=for-the-badge" height="26" alt="100+ AI evaluation projects" />&nbsp;
+  <img src="https://img.shields.io/badge/Tasks_authored-10000%2B-0B6477?style=for-the-badge" height="26" alt="10000+ tasks authored" />&nbsp;
+  <img src="https://img.shields.io/badge/Reviewed_%26_audited-10000%2B-8A3324?style=for-the-badge" height="26" alt="10000+ tasks reviewed and audited" />&nbsp;
+  <img src="https://img.shields.io/badge/Model_families_evaluated-20%2B-14746F?style=for-the-badge" height="26" alt="20+ model families evaluated" />
 </p>
 
 <p align="center">
@@ -38,7 +38,7 @@
 
 ## 🧪 Evaluation work
 
-Since early 2026 I've worked full time on evaluation for frontier models and coding agents, on **50+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
+Since early 2026 I've worked full time on evaluation for frontier models and coding agents, on **100+ projects** as an author, reviewer, super reviewer, auditor and pod lead. The job is adversarial on both sides: build a task a strong model can't fake its way through, then attack my own grader until a wrong answer can't pass either.
 
 | Area | Role | What I built or checked |
 | --- | --- | --- |
