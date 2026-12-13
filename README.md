@@ -1,7 +1,7 @@
 <h1 align="center">Anas Ansari</h1>
 
 <p align="center">
-  Senior Software Engineer &nbsp;·&nbsp; backend and distributed systems &nbsp;·&nbsp; AI evaluation &nbsp;·&nbsp; coding-agent benchmarks
+  Senior Software Engineer &nbsp;·&nbsp; backend architecture &nbsp;·&nbsp; distributed systems at scale &nbsp;·&nbsp; AI evaluation
 </p>
 
 <p align="center">
@@ -13,15 +13,19 @@
 </p>
 
 <p align="center">
-  6+ years building production backend systems: event-driven pipelines, Kafka, microservices and cloud-native services at scale.<br/>
-  Alongside that, I turn real engineering problems into tasks that frontier models and coding agents actually fail,<br/>
-  then build the hidden graders that decide, fairly, whether an agent solved the problem or only looked like it did.
+  I design and scale backend platforms that carry real load: event-driven ingestion at <b>17M+ records/day</b>,<br/>
+  a Kafka backbone at <b>120M+ events/day</b>, and microservices serving <b>1M+ API requests/day at 99.99% uptime</b>.<br/>
+  I own systems end to end, from architecture and data modelling through performance work, observability and production rollout.<br/><br/>
+  Alongside that, I build evaluations for frontier AI: tasks that strong coding agents actually fail,<br/>
+  and hidden graders that decide, fairly, whether an agent solved the problem or only looked like it did.
 </p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Backend_engineering-6%2B_years-24292F?style=for-the-badge" height="26" alt="6+ years backend engineering" />&nbsp;
   <img src="https://img.shields.io/badge/Kafka_events-120M%2B%2Fday-1F6FEB?style=for-the-badge" height="26" alt="120M+ Kafka events per day" />&nbsp;
-  <img src="https://img.shields.io/badge/Uptime-99.99%25-2EA043?style=for-the-badge" height="26" alt="99.99% uptime" />
+  <img src="https://img.shields.io/badge/Ingestion-17M%2B_records%2Fday-0B6477?style=for-the-badge" height="26" alt="17M+ records per day ingestion" />&nbsp;
+  <img src="https://img.shields.io/badge/Throughput-50%C3%97_(20K%E2%86%921M%2B%2Fday)-8A3324?style=for-the-badge" height="26" alt="50x ingestion throughput, 20K to 1M+ records per day" />&nbsp;
+  <img src="https://img.shields.io/badge/API-1M%2B_req%2Fday_%C2%B7_99.99%25_uptime-2EA043?style=for-the-badge" height="26" alt="1M+ API requests per day at 99.99% uptime" />
 </p>
 
 <p align="center">
@@ -58,10 +62,34 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 - **Event-driven, RAG-ready data pipelines** for contextual retrieval and AI analytics.
 - **Mentored engineers** on backend architecture, cloud-native development, CI/CD and code quality.
 
-### Pod Lead and Technical Super Reviewer · AI training and evaluation
-<sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Pod Lead</sub>
+#### 🏛️ Systems I designed and scaled
 
-- **Lead a pod of task writers and reviewers:** assign work, set the quality bar, mentor new contributors, and act as the final technical reviewer before submission.
+| System | Scale | Architecture and impact |
+| --- | --- | --- |
+| **Event-driven ingestion platform** | 17M+ records/day | Python on AWS Lambda, S3 staging, Kafka and PostgreSQL. Reworked the processing flow and cut redundant writes for a **50× throughput gain** (20K → 1M+ records/day) without adding hardware. |
+| **Kafka messaging backbone** | 120M+ events/day | Decoupled producers from consumers so slow downstream services stop stalling ingestion. System failure rate down 30%. |
+| **Microservices platform** | 1M+ API requests/day · 99.99% uptime | Monolith split into services on AWS Lambda, Docker and Kubernetes. Scalability up 40%, response time down 25%, server load down 35%. |
+| **Data and storage layer** | Large-scale history | Indexing and schema redesign for 50% lower PostgreSQL latency, Redis caching for 40% less storage, and an S3 timeline architecture for long-term historical tracking. |
+| **Observability** | Production-wide | Sentry, Prometheus and Grafana across services. Incident resolution time down 35%. |
+| **Enterprise migration** | Largest deal in company history | Owned architecture, delivery plan and production rollout end to end. |
+
+#### How I design for scale
+
+- **Make the hot path cheap first.** Remove redundant writes, round trips and work on the critical path before reaching for more machines.
+- **Decouple with events.** Put a durable log between producers and consumers so load spikes and slow services degrade gracefully instead of cascading.
+- **Design the data model for the queries.** Indexes, schema and caching follow real access patterns, measured rather than guessed.
+- **Measure before and after.** Metrics, traces and error tracking are part of the design, so every optimisation has a number attached.
+- **Migrate without drama.** Staged rollouts, parity checks and a way back, especially when a large customer depends on the system.
+
+### Team Lead (Pod Lead) and Technical Super Reviewer · [Mercor](https://mercor.com)
+<sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
+
+AI training and evaluation for frontier coding agents.
+
+- **Team lead for a pod of task writers and reviewers:** assign work, set the quality bar, unblock technical problems, and track every task from proposal to approval against fixed delivery deadlines.
+- **Mentor and onboard** new contributors on task design, verifier engineering, difficulty calibration and the review rubric, with hands-on reviews of their first tasks until they deliver on their own.
+- **Final technical reviewer for the team:** check proposals for originality and real-world value, then review finished packages for correctness, cheat-resistance and difficulty before submission.
+- **Turn new guidance into team process:** scoring rules, token minimums and difficulty gates become playbooks, checklists and templates the whole pod follows.
 - **Build long-horizon agentic tasks** where frontier coding agents work on their own for 4–16 hours and 500K+ tokens: performance engineering on real C codebases, data reconstruction from noisy records, and LLM post-training on a GPU budget.
 - **Ship complete packages:** Docker environment, instructions, reference solution, public dev set, hidden test set and an automated scorer with sandbox lockdown and strict compute and time budgets.
 
