@@ -36,7 +36,8 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Mercor_Elite-Top_1%25_Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite: Top 1% of Software Engineering experts" />&nbsp;
+  <img src="https://img.shields.io/badge/%F0%9F%8F%86_Mercor-Elite-D4A72C?style=for-the-badge" height="26" alt="Mercor Elite" />&nbsp;
+  <img src="https://img.shields.io/badge/%F0%9F%8C%8D_Top_1%25_worldwide-Software_Engineering_experts-D4A72C?style=for-the-badge" height="26" alt="Top 1% of Software Engineering experts worldwide" />&nbsp;
   <img src="https://img.shields.io/badge/%F0%9F%87%AE%F0%9F%87%B3_Top_1%25-experts_in_India-D4A72C?style=for-the-badge" height="26" alt="Top 1% of experts in India" />
 </p>
 
@@ -90,7 +91,7 @@ Backend and distributed systems for an enterprise cybersecurity platform.
 ### Team Lead (Pod Lead) and Technical Super Reviewer · [Mercor](https://mercor.com)
 <sub>2025 – Present · Contract · Remote · Writer → Reviewer → Technical Super Reviewer → Team Lead</sub>
 
-🏆 **Elite: Top 1% of Software Engineering experts and Top 1% in India** (2026)
+🏆 **Elite: Top 1% of Software Engineering experts worldwide and Top 1% in India** (2026)
 
 - **Team lead:** run a pod of task writers and reviewers, mentor new contributors, give final technical sign-off.
 - **Task building:** long-horizon agentic tasks for frontier coding agents, with hidden tests and tamper-resistant graders.
