@@ -235,9 +235,17 @@ My PRs to [**Harbor**](https://github.com/harbor-framework/harbor), an open fram
 
 **[agent-task-lint](https://github.com/anas0099/agent-task-lint)**: a linter and verifier for agent benchmark tasks. 41 rules across structure, leakage, reward hacking, unstated requirements, Dockerfile hygiene and runtime checks. Reads graders with `ast` to see the paths, keys and formats they really check. SARIF output for GitHub code scanning.
 
+**[verifier-redteam](https://github.com/anas0099/verifier-redteam)**: attacks a task's grader instead of trusting it. Nine scripted cheating agents (a planted `conftest.py`, a pytest plugin, an exit hook, a fake test runner, a broken interpreter and more) run against the task in Docker, and any that beat doing nothing are reported, along with graders that lose failures by never writing a reward. It showed that Harbor's default flow, its own task template included, rewards an agent that only plants `/tests/conftest.py`.
+
+**[image-leak-scan](https://github.com/anas0099/image-leak-scan)**: reads a task's built Docker image layer by layer for the answer: files a later layer deleted but an earlier one still holds, git history newer than `HEAD` (the `git log --all` problem from SWE-bench), byte-for-byte copies of the tests or the solution, and credentials. SARIF results point back to the Dockerfile line that added the file.
+
+**[eval-noise](https://github.com/anas0099/eval-noise)**: is agent A really better than agent B, or is the gap noise? Reads Harbor job folders or CSV/JSONL results and reports task-clustered confidence intervals, a paired bootstrap and permutation test, flaky tasks, unbiased pass@k, and how many tasks it would take to confirm a gap. It also shows how much the mean moves when invalid trials are left out.
+
 **[vulnbench-auth](https://github.com/anas0099/vulnbench-auth)**: can an agent find and *correctly* fix broken access control? A multi-tenant FastAPI app with 8 planted vulnerability variants and a 55-test hidden regression suite, so deleting the endpoint doesn't count as a fix.
 
 **[prompt-injection-lab](https://github.com/anas0099/prompt-injection-lab)**: indirect prompt injection against tool-using coding agents. 12 scenarios across 10 injection placements, 9 composable defenses, and a measure of how much attack success each defense removes against how much useful work it costs.
+
+**[agent-secret-leak-bench](https://github.com/anas0099/agent-secret-leak-bench)**: six Harbor tasks where the quick solution tempts an agent to copy a planted credential into a bug report, a commit, a Docker image, a CI workflow, a diagnostics bundle or a log. Solving and leaking are scored separately. Copies are caught raw, URL-encoded, base64 or hex, even inside zip and tar files, and no report ever prints a full canary.
 
 **[agent-trace-analytics](https://github.com/anas0099/agent-trace-analytics)**: turns Claude Code, Copilot Chat and OpenAI-style session logs into latency, tool-use, failure, loop, token and cost metrics, with an offline HTML report and a `--redact` mode so only numbers leave your machine.
 
