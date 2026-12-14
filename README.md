@@ -208,6 +208,10 @@ My PRs to [**Harbor**](https://github.com/harbor-framework/harbor), an open fram
 - **Silently dropped settings.** A numeric `memory = 4096` in the legacy field was thrown away, so the task ran with default memory and nobody was told. It now fails validation with a pointer to `memory_mb`.
 - **A lint rule with blind spots.** `verifier-network-download` missed `curl -LO`, `curl -fsSLo FILE` and `--remote-name`. Clustered short options are now split before the check. Over all 155 Terminal-Bench tasks the findings stayed at 425, so no new false positives.
 
+Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/open-defect/reporters/anas0099), a public record of defects in the benchmarks AI labs report on. [terminal-bench#2964](https://github.com/harbor-framework/terminal-bench/issues/2964), on the `freight-dispatch-shift` task, is listed there as a confirmed defect.
+
+[![Open Defect reporter](https://posttrain.dev/api/reporters/anas0099/badge.svg)](https://posttrain.dev/open-defect/reporters/anas0099)
+
 <!-- activity:start -->
 
 **5 pull requests** to repositories I don't own · 0 merged · 5 open
