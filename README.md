@@ -237,7 +237,7 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 **[coding-agent-eval](https://github.com/anas0099/coding-agent-eval)**: runs coding agents on repo-level tasks in a fresh Docker sandbox per trial (`--network none`, resource limits), grades with tests the agent never saw, and reports unbiased pass@k, k-of-n, refusals, turns, tokens and cost. Infrastructure errors are kept out of the model's score.
 
-**[agent-task-lint](https://github.com/anas0099/agent-task-lint)**: a linter and verifier for agent benchmark tasks. 41 rules across structure, leakage, reward hacking, unstated requirements, Dockerfile hygiene and runtime checks. Reads graders with `ast` to see the paths, keys and formats they really check. SARIF output for GitHub code scanning.
+**[agent-task-lint](https://github.com/anas0099/agent-task-lint)**: a linter and verifier for agent benchmark tasks. 44 rules across structure, leakage, reward hacking, unstated requirements, Dockerfile hygiene and runtime checks. Reads graders with `ast` to see the paths, keys and formats they really check. SARIF output for GitHub code scanning.
 
 **[verifier-redteam](https://github.com/anas0099/verifier-redteam)**: attacks a task's grader instead of trusting it. Nine scripted cheating agents (a planted `conftest.py`, a pytest plugin, an exit hook, a fake test runner, a broken interpreter and more) run against the task in Docker, and any that beat doing nothing are reported, along with graders that lose failures by never writing a reward. It showed that Harbor's default flow, its own task template included, rewards an agent that only plants `/tests/conftest.py`.
 
