@@ -214,10 +214,11 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**5 pull requests** to repositories I don't own · 0 merged · 5 open
+**6 pull requests** to repositories I don't own · 0 merged · 6 open
 
 **[harbor-framework/adapters](https://github.com/harbor-framework/adapters)**
 
+- [#191 fix(swebench): leave no reward when the parser crashes instead of scoring 0](https://github.com/harbor-framework/adapters/pull/191) `OPEN`
 - [#180 fix(featbench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/180) `OPEN`
 - [#178 fix(swebench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/178) `OPEN`
 
