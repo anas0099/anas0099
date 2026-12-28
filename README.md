@@ -214,13 +214,22 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**6 pull requests** to repositories I don't own · 0 merged · 6 open
+**9 pull requests** to repositories I don't own · 0 merged · 9 open
 
 **[harbor-framework/adapters](https://github.com/harbor-framework/adapters)**
 
+- [#208 aider_polyglot: restore build and test configuration before grading](https://github.com/harbor-framework/adapters/pull/208) `OPEN`
 - [#191 fix(swebench): leave no reward when the parser crashes instead of scoring 0](https://github.com/harbor-framework/adapters/pull/191) `OPEN`
 - [#180 fix(featbench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/180) `OPEN`
 - [#178 fix(swebench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/178) `OPEN`
+
+**[aisa-group/PostTrainBench](https://github.com/aisa-group/PostTrainBench)**
+
+- [#105 extract_token_usage: read the usage from codex --json traces](https://github.com/aisa-group/PostTrainBench/pull/105) `OPEN`
+
+**[xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld)**
+
+- [#1052 fix(multi_apps): count sar samples, not every timed line, in 2373b66a](https://github.com/xlang-ai/OSWorld/pull/1052) `OPEN`
 
 **[harbor-framework/harbor](https://github.com/harbor-framework/harbor)**
 
