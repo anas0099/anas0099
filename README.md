@@ -208,7 +208,14 @@ My PRs to [**Harbor**](https://github.com/harbor-framework/harbor), an open fram
 - **Silently dropped settings.** A numeric `memory = 4096` in the legacy field was thrown away, so the task ran with default memory and nobody was told. It now fails validation with a pointer to `memory_mb`.
 - **A lint rule with blind spots.** `verifier-network-download` missed `curl -LO`, `curl -fsSLo FILE` and `--remote-name`. Clustered short options are now split before the check. Over all 155 Terminal-Bench tasks the findings stayed at 425, so no new false positives.
 
-Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/open-defect/reporters/anas0099), a public record of defects in the benchmarks AI labs report on. [terminal-bench#2964](https://github.com/harbor-framework/terminal-bench/issues/2964), on the `freight-dispatch-shift` task, is listed there as a confirmed defect.
+Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/open-defect/reporters/anas0099), a public record of defects in the benchmarks AI labs report on. It lists **4 confirmed defects** from my reports, 3 of them with a fix open:
+
+| Benchmark | Defect | Report |
+| --- | --- | --- |
+| **PostTrainBench** | The cost script misses the result event in newer traces, or reads a running total too early ($9.93 instead of $77.46 in one public run) | [#106](https://github.com/aisa-group/PostTrainBench/pull/106), fix open |
+| **PostTrainBench** | The token usage script stops with an error on completed runs that log JSON, or drops them as incomplete | [#105](https://github.com/aisa-group/PostTrainBench/pull/105), fix open |
+| **OSWorld** | A CPU statistics task scores correct `sar` reports 0 if they have per-CPU rows or a repeated header | [#1052](https://github.com/xlang-ai/OSWorld/pull/1052), fix open |
+| **Terminal-Bench** | The `freight-dispatch-shift` verifier accepts an audit command that always prints the same success result | [#2964](https://github.com/harbor-framework/terminal-bench/issues/2964), reported |
 
 [![Open Defect reporter](https://posttrain.dev/api/reporters/anas0099/badge.svg)](https://posttrain.dev/open-defect/reporters/anas0099)
 
