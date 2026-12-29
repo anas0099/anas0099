@@ -221,7 +221,18 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**9 pull requests** to repositories I don't own · 0 merged · 9 open
+**13 pull requests** to repositories I don't own · 0 merged · 13 open
+
+**[open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit)**
+
+- [#2045 [Fix] VGRPBench: check the numbers in fieldexplore answers](https://github.com/open-compass/VLMEvalKit/pull/2045) `OPEN`
+- [#2044 [Fix] VGRPBench: use each puzzle's own grid size when scoring](https://github.com/open-compass/VLMEvalKit/pull/2044) `OPEN`
+- [#2042 [Fix] MM-HELIX: load the word list of the WordLadder scorer](https://github.com/open-compass/VLMEvalKit/pull/2042) `OPEN`
+
+**[aisa-group/PostTrainBench](https://github.com/aisa-group/PostTrainBench)**
+
+- [#106 compute_claude_costs: find the cost in newer traces and use the final total](https://github.com/aisa-group/PostTrainBench/pull/106) `OPEN`
+- [#105 extract_token_usage: read the usage from codex --json traces](https://github.com/aisa-group/PostTrainBench/pull/105) `OPEN`
 
 **[harbor-framework/adapters](https://github.com/harbor-framework/adapters)**
 
@@ -229,10 +240,6 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 - [#191 fix(swebench): leave no reward when the parser crashes instead of scoring 0](https://github.com/harbor-framework/adapters/pull/191) `OPEN`
 - [#180 fix(featbench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/180) `OPEN`
 - [#178 fix(swebench): fail closed when the generated verifier exits early](https://github.com/harbor-framework/adapters/pull/178) `OPEN`
-
-**[aisa-group/PostTrainBench](https://github.com/aisa-group/PostTrainBench)**
-
-- [#105 extract_token_usage: read the usage from codex --json traces](https://github.com/aisa-group/PostTrainBench/pull/105) `OPEN`
 
 **[xlang-ai/OSWorld](https://github.com/xlang-ai/OSWorld)**
 
