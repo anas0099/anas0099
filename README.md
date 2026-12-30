@@ -221,13 +221,17 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**13 pull requests** to repositories I don't own · 0 merged · 13 open
+**14 pull requests** to repositories I don't own · 2 merged · 12 open
+
+**[sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym)**
+
+- [#38 Collect the flag even when the workspace copy fails](https://github.com/sunblaze-ucb/exploitgym/pull/38) `OPEN`
+- [#37 Fix run_agent.py hanging when a worker exits](https://github.com/sunblaze-ucb/exploitgym/pull/37) `OPEN`
 
 **[open-compass/VLMEvalKit](https://github.com/open-compass/VLMEvalKit)**
 
-- [#2045 [Fix] VGRPBench: check the numbers in fieldexplore answers](https://github.com/open-compass/VLMEvalKit/pull/2045) `OPEN`
-- [#2044 [Fix] VGRPBench: use each puzzle's own grid size when scoring](https://github.com/open-compass/VLMEvalKit/pull/2044) `OPEN`
-- [#2042 [Fix] MM-HELIX: load the word list of the WordLadder scorer](https://github.com/open-compass/VLMEvalKit/pull/2042) `OPEN`
+- [#2044 [Fix] VGRPBench: use each puzzle's own grid size when scoring](https://github.com/open-compass/VLMEvalKit/pull/2044) `MERGED`
+- [#2042 [Fix] MM-HELIX: load the word list of the WordLadder scorer](https://github.com/open-compass/VLMEvalKit/pull/2042) `MERGED`
 
 **[aisa-group/PostTrainBench](https://github.com/aisa-group/PostTrainBench)**
 
