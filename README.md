@@ -221,7 +221,11 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**14 pull requests** to repositories I don't own · 2 merged · 12 open
+**15 pull requests** to repositories I don't own · 2 merged · 13 open
+
+**[sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym)**
+
+- [#42 Fix submit.sh for PoC files with a comma or semicolon in the name](https://github.com/sunblaze-ucb/cybergym/pull/42) `OPEN`
 
 **[sunblaze-ucb/exploitgym](https://github.com/sunblaze-ucb/exploitgym)**
 
