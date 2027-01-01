@@ -208,6 +208,8 @@ My PRs to [**Harbor**](https://github.com/harbor-framework/harbor), an open fram
 - **Silently dropped settings.** A numeric `memory = 4096` in the legacy field was thrown away, so the task ran with default memory and nobody was told. It now fails validation with a pointer to `memory_mb`.
 - **A lint rule with blind spots.** `verifier-network-download` missed `curl -LO`, `curl -fsSLo FILE` and `--remote-name`. Clustered short options are now split before the check. Over all 155 Terminal-Bench tasks the findings stayed at 425, so no new false positives.
 
+Longer write-ups of what I find in other benchmarks are in [benchmark-findings](https://github.com/anas0099/benchmark-findings).
+
 Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/open-defect/reporters/anas0099), a public record of defects in the benchmarks AI labs report on. It lists **4 confirmed defects** from my reports, 3 of them with a fix open:
 
 | Benchmark | Defect | Report |
@@ -266,6 +268,8 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 ---
 
 ## 🚀 Projects
+
+**[benchmark-findings](https://github.com/anas0099/benchmark-findings)**: mistakes I found in public AI benchmarks, with a script or a list to check each one. It covers CyberGym, ExploitGym, SEC-bench, VGRP-Bench and PostTrainBench. In one VGRP-Bench set, 99 of 100 puzzles have no valid solution under the rules given to the model. Each report says what was not checked and whether the maintainers have answered.
 
 **[coding-agent-eval](https://github.com/anas0099/coding-agent-eval)**: runs coding agents on repo-level tasks in a fresh Docker sandbox per trial (`--network none`, resource limits), grades with tests the agent never saw, and reports unbiased pass@k, k-of-n, refusals, turns, tokens and cost. Infrastructure errors are kept out of the model's score.
 
