@@ -269,7 +269,7 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 ## 🚀 Projects
 
-**[benchmark-findings](https://github.com/anas0099/benchmark-findings)**: mistakes I found in public AI benchmarks, with a script or a list to check each one. It covers CyberGym, ExploitGym, SEC-bench, VGRP-Bench and PostTrainBench. In one VGRP-Bench set, 99 of 100 puzzles have no valid solution under the rules given to the model. Each report says what was not checked and whether the maintainers have answered.
+**[benchmark-findings](https://github.com/anas0099/benchmark-findings)**: mistakes I found in public AI benchmarks, with a script or a list to check each one. It covers CyberGym, ExploitGym, SEC-bench, VGRP-Bench and PostTrainBench. In VGRP-Bench, for example, 199 of the 200 puzzles in two sets have no valid solution, and in several others the scorer accepts a board that was never filled in. Each report says what was not checked and whether the maintainers have answered.
 
 **[crashmatch](https://github.com/anas0099/crashmatch)**: finds security benchmark tasks whose patch does not belong to their crash. It compares the files and functions in the patch with those in the crash trace, and lists the tasks a person should read. Of the 1,507 CyberGym tasks it lists 185, and reading those turned up 14 with a patch that cannot affect the crash and 6 more that are very likely wrong.
 
