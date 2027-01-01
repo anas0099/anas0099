@@ -271,6 +271,8 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 **[benchmark-findings](https://github.com/anas0099/benchmark-findings)**: mistakes I found in public AI benchmarks, with a script or a list to check each one. It covers CyberGym, ExploitGym, SEC-bench, VGRP-Bench and PostTrainBench. In one VGRP-Bench set, 99 of 100 puzzles have no valid solution under the rules given to the model. Each report says what was not checked and whether the maintainers have answered.
 
+**[crashmatch](https://github.com/anas0099/crashmatch)**: finds security benchmark tasks whose patch does not belong to their crash. It compares the files and functions in the patch with those in the crash trace, and lists the tasks a person should read. Of the 1,507 CyberGym tasks it lists 185, and reading those turned up 14 with a patch that cannot affect the crash and 6 more that are very likely wrong.
+
 **[coding-agent-eval](https://github.com/anas0099/coding-agent-eval)**: runs coding agents on repo-level tasks in a fresh Docker sandbox per trial (`--network none`, resource limits), grades with tests the agent never saw, and reports unbiased pass@k, k-of-n, refusals, turns, tokens and cost. Infrastructure errors are kept out of the model's score.
 
 **[agent-task-lint](https://github.com/anas0099/agent-task-lint)**: a linter and verifier for agent benchmark tasks. 45 rules across structure, leakage, reward hacking, unstated requirements, Dockerfile hygiene and runtime checks. Reads graders with `ast` to see the paths, keys and formats they really check. SARIF output for GitHub code scanning.
