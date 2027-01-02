@@ -223,7 +223,11 @@ Benchmark bugs I report are also tracked by [Open Defect](https://posttrain.dev/
 
 <!-- activity:start -->
 
-**15 pull requests** to repositories I don't own · 2 merged · 13 open
+**16 pull requests** to repositories I don't own · 2 merged · 14 open
+
+**[ryf1123/VGRP-Bench](https://github.com/ryf1123/VGRP-Bench)**
+
+- [#4 Fix wrong answers scored as correct, and right answers scored as wrong](https://github.com/ryf1123/VGRP-Bench/pull/4) `OPEN`
 
 **[sunblaze-ucb/cybergym](https://github.com/sunblaze-ucb/cybergym)**
 
